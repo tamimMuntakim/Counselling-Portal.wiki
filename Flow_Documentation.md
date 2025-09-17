@@ -5,7 +5,7 @@ The Counselling Portal is a web application designed to connect **users**, **cou
 
 The following flow diagram illustrates the interactions between different user roles and system modules:
 
-![System Flow Diagram](<img src="resources\images\CPC_Project_flow_Diagram.png">)
+![System Flow Diagram]("resources\images\CPC_Project_flow_Diagram.png")
 
 ---
 
