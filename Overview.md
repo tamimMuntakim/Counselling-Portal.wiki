@@ -1,0 +1,3 @@
+## Overview
+Counselling portal in an online place for students for receiving counselling from well-trained counselor. As depression is becoming a serious problem in the midst of people, our website provides an easy way to overcome the problem.  
+There will be three types of user: Admin, Student and Counselor. Admin has the supreme power. S/he can monitor everything. From managing other admins, students, counselor to track meetings and all. The Counselor will be there for providing counselling to students and answering anonymous questions. The students will take counselling and answers from the counselors.
