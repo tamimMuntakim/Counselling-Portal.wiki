@@ -1,4 +1,4 @@
-# Counselling Portal – Anonymour Query
+# Counselling Portal – Anonymous Query
 
-## Anonymous Check UI Draft
+## Anonymous Query
 ![Anonymous Query](./resources/images/Anonymous_Query.jpg)
