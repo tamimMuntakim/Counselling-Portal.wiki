@@ -6,7 +6,9 @@ The \*\*Counselor Dashboard\*\* is a centralized interface designed to help coun
 
 
 
-!\[Counselor Dashboard UI](./resources/images/counselor\_dashboard.jpg")
+
+
+!\[Counselor Dashboard UI](./resources/images/counselor\_dashboard.jpg)
 
 ---
 
