@@ -3,7 +3,7 @@
 This dashboard is designed to give counselors a calm, intuitive workspace to manage their clients, appointments, and progress tracking—all in one place.
 
 ### 🖼️ UI Preview
-![Counselor Dashboard UI](./resources/images/counselr_dashboard.jpg)
+![Counselor Dashboard UI](./resources/images/counselor_dashboard.jpg)
 
 ### ✨ Key Features
 
@@ -16,7 +16,7 @@ This dashboard is designed to give counselors a calm, intuitive workspace to man
   - Reports
   - Settings
 - **Top Bar**:
-  - Welcome message (e.g., *Welcome, Counselor Wasef*)
+  - Welcome message (e.g., *Welcome, Counselor Rimon*)
   - Profile photo + dropdown
   - Notification bell (optional)
 
@@ -31,8 +31,6 @@ This dashboard is designed to give counselors a calm, intuitive workspace to man
 - **Recent Notes** (Bottom Left):
   - Cards showing latest notes per client
 
-- **Quick Actions** (Bottom Right):
-  - Buttons: *Add Note*, *Schedule Session*, *View Reports*
 
 #### 🎨 Design Style
 - **Colors**: Light blue, white, soft gray
