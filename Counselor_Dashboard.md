@@ -1,123 +1,45 @@
-\# Counselor Dashboard
+## 🧠 Counselor Dashboard UI Overview
 
+This dashboard is designed to give counselors a calm, intuitive workspace to manage their clients, appointments, and progress tracking—all in one place.
 
+### 🖼️ UI Preview
+![Counselor Dashboard UI](./resources/images/counselr_dashboard.jpg)
 
-The \*\*Counselor Dashboard\*\* is a centralized interface designed to help counselors efficiently manage clients, track progress, and handle appointments. The design follows a clean and minimalist layout with soft colors, rounded corners, and a professional look.
+### ✨ Key Features
 
+#### 🧭 Layout Structure
+- **Sidebar Navigation** (Left Panel):
+  - Dashboard
+  - Clients
+  - Notes
+  - Appointments
+  - Reports
+  - Settings
+- **Top Bar**:
+  - Welcome message (e.g., *Welcome, Counselor Wasef*)
+  - Profile photo + dropdown
+  - Notification bell (optional)
 
+#### 📊 Main Dashboard Content
+- **Upcoming Appointments** (Top Left):
+  - Table with time, client name, and status
+  - Quick action buttons: *Reschedule*, *Cancel*
 
-<<<<<<< HEAD
+- **Client Progress Overview** (Top Right):
+  - Line chart or progress bars showing stress level trends or improvement percentages
 
+- **Recent Notes** (Bottom Left):
+  - Cards showing latest notes per client
 
-=======
->>>>>>> d3f11642d0adf3d7624df40ee4558ed24cc1fd6c
-!\[Counselor Dashboard UI](./resources/images/counselor\_dashboard.jpg)
+- **Quick Actions** (Bottom Right):
+  - Buttons: *Add Note*, *Schedule Session*, *View Reports*
 
----
-
-
-
-\## Layout Structure
-
-
-
-\### Sidebar (Left Navigation)
-
-\- \*\*Dashboard\*\* – Quick overview of all activities.  
-
-\- \*\*Clients\*\* – List of assigned students with profile details.  
-
-\- \*\*Notes\*\* – Private notes per client, accessible only by the counselor.  
-
-\- \*\*Appointments\*\* – Calendar view for scheduling, rescheduling, or canceling sessions.  
-
-\- \*\*Reports\*\* – Progress reports and client analytics.  
-
-\- \*\*Settings\*\* – Profile and system preferences.  
-
-
-
-\### Top Bar (Header)
-
-\- Welcome message with the counselor’s name.  
-
-\- Profile picture with dropdown options (e.g., settings, logout).  
-
-\- Notification bell for reminders and alerts.  
-
-
+#### 🎨 Design Style
+- **Colors**: Light blue, white, soft gray
+- **Cards**: Rounded corners, subtle shadows
+- **Icons**: Minimalist (Material Icons / FontAwesome)
+- **Fonts**: Clean sans-serif (Roboto / Open Sans)
 
 ---
 
-
-
-\## Main Content Sections
-
-
-
-\### Upcoming Appointments
-
-\- Displays a list of scheduled sessions.  
-
-\- Columns: \*\*Date | Client Name | Status\*\*.  
-
-\- Quick actions: \*\*Reschedule\*\* or \*\*Cancel\*\*.  
-
-
-
-\### Client Progress Overview
-
-\- Visual representation of client progress.  
-
-\- \*\*Charts or progress bars\*\* to indicate stress-level improvements.  
-
-\- Helps counselors quickly assess overall client well-being.  
-
-
-
-\### Recent Notes
-
-\- Shows the latest notes added for clients.  
-
-\- Each note includes \*\*client name, date, and a short excerpt\*\*.  
-
-
-
-\### Quick Actions
-
-\- Buttons for frequently used tasks:  
-
-&nbsp; - \*\*Add Note\*\*  
-
-&nbsp; - \*\*Schedule Session\*\*  
-
-&nbsp; - \*\*View Reports\*\*  
-
-
-
----
-
-
-
-\## Design Style
-
-\- \*\*Color Scheme:\*\* Light blue, white, and soft gray for a calm and professional atmosphere.  
-
-\- \*\*Typography:\*\* Clean sans-serif fonts (e.g., Roboto, Open Sans).  
-
-\- \*\*UI Elements:\*\* Rounded cards with subtle shadows for separation.  
-
-\- \*\*Icons:\*\* Minimalist and intuitive, ensuring easy navigation.  
-
-
-
----
-
-
-
-\## Purpose
-
-The Counselor Dashboard provides counselors with a \*\*clear overview of appointments, client progress, and recent activities\*\*, enabling them to make informed decisions and improve client engagement.
-
-
-
+This layout ensures counselors can quickly assess their day, track client progress, and take action—all with a soothing, professional interface.
