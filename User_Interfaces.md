@@ -1,17 +1,42 @@
 # User Interfaces
 ---
 
-## 1. **Landing Page**
+## 1. **Landing Page** by Tamim
 ![Langding Page](./resources/ui/tamim/landing_page_1.png)
 ![Langding Page](./resources/ui/tamim/landing_page_2.png)
 ![Langding Page](./resources/ui/tamim/landing_page_3.png)
 
 ---
 
-## 2. **Meeting Management**
+## 2. **Meeting Management** by Tamim
 ![Meeting Management](./resources/ui/tamim/meeting_management_1.png)
 ![Meeting Management](./resources/ui/tamim/meeting_management_2.png)
 ![Meeting Management](./resources/ui/tamim/meeting_management_3.png)
+
+
+---
+## 3. **Login interface** by Wasef
+![Login interface](./resources/ui/wasef/login-ui-1.png)
+![Login interface](./resources/ui/wasef/login-ui-2.png)
+![Login interface](./resources/ui/wasef/login-ui-3.png)
+![Login interface](./resources/ui/wasef/login-ui-4.png)
+![Login interface](./resources/ui/wasef/login-ui-5.png)
+![Login interface](./resources/ui/wasef/login-ui-6.png)
+![Login interface](./resources/ui/wasef/login-ui-7.png)
+![Login interface](./resources/ui/wasef/login-ui-8.png)
+![Login interface](./resources/ui/wasef/login-ui-9.png)
+![Login interface](./resources/ui/wasef/login-ui-10.png)
+![Login interface](./resources/ui/wasef/login-ui-11.png)
+![Login interface](./resources/ui/wasef/login-ui-12.png)
+
+
+---
+
+
+## 4. **User Management** by Wasef
+![User Management](./resources/ui/wasef/user-management-ui-1.jpg)
+![User Management](./resources/ui/wasef/user-management-ui-2.jpg)
+![User Management](./resources/ui/wasef/user-management-ui-3.jpg)
 
 
 ---
