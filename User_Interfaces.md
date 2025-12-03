@@ -52,10 +52,23 @@
 ---
 
 ## 5. ** Analytics Dashboard** by shawlin
-![Quiz interface](./resources/ui/shawlin/ana1.png)
-![Quiz interface](./resources/ui/shawlin/image1.png)
-![Quiz interface](./resources/ui/shawlin/ana2.png)
-![Quiz interface](./resources/ui/shawlin/ana3.png)
-![Quiz interface](./resources/ui/shawlin/ana4.png)
+![Analytics Dashboard](./resources/ui/shawlin/ana1.png)
+![Analytics Dashboard](./resources/ui/shawlin/image1.png)
+![Analytics Dashboard](./resources/ui/shawlin/ana2.png)
+![Analytics Dashboard](./resources/ui/shawlin/ana3.png)
+![Analytics Dashboard](./resources/ui/shawlin/ana4.png)
+
+---
+
+## 6. **Counselor Anaytical Dashboard** by Rimon
+![Counselor Analytical Dashboard](./resources/ui/rimon/AnalyticalDashboard.png)
+![Counselor Performance](./resources/ui/rimon/CounselorPerformance.png)
+![Student Engagement](./resources/ui/rimon/StudentEngagement.png)
+
+---
+## 7. **Notes & Progress Report** by Rimon
+![Notes & Progress Report](./resources/ui/rimon/Notes&ProgressReport.png)
+![Session Notes](./resources/ui/rimon/SessionNotes.png)
+![Progress Report](./resources/ui/rimon/ProgressReport.png)
 
 ---
