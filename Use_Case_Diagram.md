@@ -1,0 +1,1 @@
+![Use Case diagram](./resources/images/CPC_use_case.png)
