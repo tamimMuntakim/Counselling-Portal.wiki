@@ -40,3 +40,22 @@
 
 
 ---
+## 5. **Stress Detection Quiz** by shawlin
+![Quiz interface](./resources/ui/shawlin/image.png)
+![Quiz interface](./resources/ui/shawlin/image1.png)
+![Quiz interface](./resources/ui/shawlin/2.png)
+![Quiz interface](./resources/ui/shawlin/3.png)
+![Quiz interface](./resources/ui/shawlin/4.png)
+![Quiz interface](./resources/ui/shawlin/5.png)
+![Quiz interface](./resources/ui/shawlin/6.png)
+
+---
+
+## 5. ** Analytics Dashboard** by shawlin
+![Quiz interface](./resources/ui/shawlin/ana1.png)
+![Quiz interface](./resources/ui/shawlin/image1.png)
+![Quiz interface](./resources/ui/shawlin/ana2.png)
+![Quiz interface](./resources/ui/shawlin/ana3.png)
+![Quiz interface](./resources/ui/shawlin/ana4.png)
+
+---
